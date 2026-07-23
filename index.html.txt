@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Yangu</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        p {
+            font-size: 20px;
+            color: #333;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Karibu kwenye Website Yangu</h1>
+
+    <p>Jina langu ni Felin.</p>
+    <p>Ninajifunza kutengeneza website.</p>
+
+    <button onclick="salamu()">Bonyeza hapa</button>
+
+    <script>
+        function salamu() {
+            alert("Karibu sana kwenye website yangu!");
+        }
+    </script>
+<script src="script.js"></script>
+
+</body>
+</html>
